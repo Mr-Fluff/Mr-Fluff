@@ -67,8 +67,8 @@ const banner = (theme) => `<!doctype html><html><head>${base(theme)}<style>
   <div class="left">
     <div class="hi hand">Hi, I'm</div>
     <h1 class="display">Srinivasa<br><span class="sai">Sai<u></u></span> Damarla</h1>
-    <div class="line display">I keep software projects <b>moving</b></div>
-    <div class="chips"><span class="chip"><i style="background:var(--accent)"></i>IT project manager</span><span class="chip"><i style="background:var(--sage)"></i>Canberra, Australia</span><span class="chip"><i style="background:var(--mustard)"></i>MComp Data Science, ANU</span></div>
+    <div class="line display">I build <b>fun</b> things and dig into data</div>
+    <div class="chips"><span class="chip"><i style="background:var(--accent)"></i>Always tinkering</span><span class="chip"><i style="background:var(--sage)"></i>Canberra, Australia</span><span class="chip"><i style="background:var(--mustard)"></i>Data science, ANU</span></div>
   </div>
   <div class="note hand">Mr. Fluff,<br>my sidekick</div><div class="arrow">${arrow}</div>
   <div class="stage"><div class="blob"></div><img class="fluff" src="${fluff}"></div>
