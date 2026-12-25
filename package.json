@@ -1,0 +1,16 @@
+{
+  "name": "mr-fluff-profile",
+  "private": true,
+  "description": "My GitHub profile page and the brand it shares with my other projects.",
+  "type": "module",
+  "scripts": {
+    "fluff": "node brand/capture-fluff.mjs",
+    "render": "node brand/render.mjs"
+  },
+  "devDependencies": {
+    "@fontsource-variable/bricolage-grotesque": "^6.0.0",
+    "@fontsource-variable/caveat": "^6.0.0",
+    "@fontsource-variable/dm-sans": "^6.0.0",
+    "playwright": "1.57"
+  }
+}

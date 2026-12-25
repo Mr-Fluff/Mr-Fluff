@@ -1,22 +1,26 @@
-## Hi there 👋 I'm Srinivasa Sai Damarla
+<a href="https://srinivasasaidamarla.netlify.app/">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="brand/assets/banner-dark.png">
+    <img alt="Srinivasa Sai Damarla. I keep software projects moving. IT project manager in Canberra, with Mr. Fluff, my sidekick." src="brand/assets/banner-light.png" width="100%">
+  </picture>
+</a>
 
-**Technical Project Coordinator** | **Australian National University Graduate** | **Canberra, Australia**
+I'm an IT project manager in Canberra. I trained as an electronics engineer, did computer vision research, and hold a Master's in data science from ANU, so I can talk to clients and engineers in their own language. Off the clock I build things for fun, and small tools that make everyday life a little better, for me and the people around me. Add-ons to the day, not replacements for it.
 
-### 🛠️ Tech Stack
-![Python](https://img.shields.io/badge/-Python-3776AB?style=flat&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/-Java-007396?style=flat&logo=java&logoColor=white)
-![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
-![React](https://img.shields.io/badge/-React-61DAFB?style=flat&logo=react&logoColor=black)
-![Next.js](https://img.shields.io/badge/-Next.js-000000?style=flat&logo=next.js&logoColor=white)
-![C](https://img.shields.io/badge/-C-A8B9CC?style=flat&logo=c&logoColor=black)
-![C++](https://img.shields.io/badge/-C++-00599C?style=flat&logo=cplusplus&logoColor=white)
-![HTML](https://img.shields.io/badge/-HTML-E34F26?style=flat&logo=html5&logoColor=white)
-![CSS](https://img.shields.io/badge/-CSS-1572B6?style=flat&logo=css3&logoColor=white)
-![Tableau](https://img.shields.io/badge/-Tableau-E97627?style=flat&logo=tableau&logoColor=white)
+### Selected work
 
-### 📂 Projects
-- **[HoliStay](https://github.com/Mr-Fluff/holistay)**: an Android app (Java) for booking affordable stays in Boston, built for ANU's Software Construction course.
-- **[The Weather App](https://github.com/Mr-Fluff/weather-app)**: real-time weather for any city from the OpenWeatherMap API, responsive, with light and dark modes.
-- **[Netflix titles analysis](https://github.com/Mr-Fluff/netflix-titles-dataset-analysis)**: cleaning and exploring the Netflix dataset, then three recommenders compared (CountVectorizer, TF-IDF with SVD, and an autoencoder).
+<a href="https://github.com/Mr-Fluff/holistay"><picture><source media="(prefers-color-scheme: dark)" srcset="brand/assets/work-holistay-dark.png"><img alt="Holistay: an Android app for affordable stays in Boston" src="brand/assets/work-holistay-light.png" width="32%"></picture></a> <a href="https://github.com/Mr-Fluff/weather-app"><picture><source media="(prefers-color-scheme: dark)" srcset="brand/assets/work-weather-dark.png"><img alt="Weather app: real-time weather for cities worldwide" src="brand/assets/work-weather-light.png" width="32%"></picture></a> <a href="https://github.com/Mr-Fluff/netflix-titles-dataset-analysis"><picture><source media="(prefers-color-scheme: dark)" srcset="brand/assets/work-netflix-dark.png"><img alt="Netflix titles: dataset analysis and three recommenders" src="brand/assets/work-netflix-light.png" width="32%"></picture></a>
 
-🌐 **[Portfolio](https://srinivasasaidamarla.netlify.app/)** | ⚡ *Always learning, always coding, love tinkering...*
+### On the workbench
+
+- A phone workout log that runs on Cloudflare Workers and deploys itself from GitHub.
+- A small suite of self-hosted everyday apps that share one database.
+- A simulated planet left to run on its own, to see what its people invent.
+
+### Toolbox
+
+Python · Java · TypeScript · JavaScript · React · Next.js · C and C++ · SQL · Tableau · Cloudflare
+
+---
+
+**[Portfolio](https://srinivasasaidamarla.netlify.app/)** · **[LinkedIn](https://linkedin.com/in/srinivasa-sai-damarla)** · **[Email](mailto:srinivasa.sai.damarla@gmail.com)** · open to opportunities, and good coffee chats.
