@@ -14,4 +14,9 @@
 ![CSS](https://img.shields.io/badge/-CSS-1572B6?style=flat&logo=css3&logoColor=white)
 ![Tableau](https://img.shields.io/badge/-Tableau-E97627?style=flat&logo=tableau&logoColor=white)
 
+### 📂 Projects
+- **[HoliStay](https://github.com/Mr-Fluff/HoliStay)**: an Android app (Java) for booking affordable stays in Boston, built for ANU's Software Construction course.
+- **[The Weather App](https://github.com/Mr-Fluff/The-Weather-App)**: real-time weather for any city from the OpenWeatherMap API, responsive, with light and dark modes.
+- **[Netflix titles analysis](https://github.com/Mr-Fluff/netflix-titles-dataset-analysis)**: cleaning and exploring the Netflix dataset, then three recommenders compared (CountVectorizer, TF-IDF with SVD, and an autoencoder).
+
 🌐 **[Portfolio](https://srinivasasaidamarla.netlify.app/)** | ⚡ *Always learning, always coding, love tinkering...*
