@@ -36,7 +36,7 @@ const base = (theme) => `
   .hand{font-family:"${tokens.fonts.hand}",cursive}
   .paper{background-color:var(--bg);background-image:radial-gradient(var(--dots) 1.4px,transparent 1.6px);background-size:22px 22px}
   .chip{display:inline-flex;align-items:center;gap:8px;padding:7px 14px;border:2px solid var(--outline);border-radius:999px;background:var(--card);font-weight:600;font-size:15px;box-shadow:3px 3px 0 var(--outline)}
-  .chip i{width:9px;height:9px;border-radius:50%;display:inline-block}
+  .chip svg{flex:none}
 </style>`;
 
 // Small stickers in the portfolio's style.
@@ -44,6 +44,14 @@ const gantt = `<svg width="150" height="112" viewBox="0 0 150 112"><g transform=
 const burst = (c, s = 46) => `<svg width="${s}" height="${s}" viewBox="0 0 46 46"><path d="M23 2l4.6 7.4 8.5-2.1-.9 8.7 7.9 3.8-5.9 6.4 3.6 8-8.6 1.1-2.4 8.4L23 39.6l-6.8 4.3-2.4-8.4-8.6-1.1 3.6-8-5.9-6.4 7.9-3.8-.9-8.7 8.5 2.1z" fill="var(--${c})" stroke="var(--outline)" stroke-width="2.5" stroke-linejoin="round"/></svg>`;
 const plus = (c, s = 30) => `<svg width="${s}" height="${s}" viewBox="0 0 30 30"><path d="M15 3v24M3 15h24" stroke="var(--${c})" stroke-width="5" stroke-linecap="round"/></svg>`;
 const arrow = `<svg width="130" height="80" viewBox="0 0 130 80"><path d="M10 8c4 34 34 58 98 50" fill="none" stroke="var(--tangerine)" stroke-width="3.5" stroke-linecap="round"/><path d="M96 46l14 12-16 9" fill="none" stroke="var(--tangerine)" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/></svg>`;
+
+// Line icons for chips, in the portfolio's style (24px grid, 2px stroke, round joins).
+const icon = (d) => `<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">${d}</svg>`;
+const ICONS = {
+  wrench: icon(`<path d="M14.7 6.3a4 4 0 0 0 5 5L22 13.6a1 1 0 0 1 0 1.4l-.6.6a1 1 0 0 1-1.4 0l-2.3-2.3"/><path d="M14.7 6.3 9 12l-5.3 5.3a2.1 2.1 0 0 0 3 3L12 15l5.7-5.7"/><path d="M14.7 6.3 17.4 3.6a4 4 0 0 0-5 5"/>`),
+  pin: icon(`<path d="M20 10c0 5-8 12-8 12s-8-7-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/>`),
+  cap: icon(`<path d="M22 10 12 5 2 10l10 5 10-5z"/><path d="M6 12v5c3 2 9 2 12 0v-5"/><path d="M22 10v6"/>`),
+};
 
 // ---------- the pages ----------
 
@@ -68,7 +76,7 @@ const banner = (theme) => `<!doctype html><html><head>${base(theme)}<style>
     <div class="hi hand">Hi, I'm</div>
     <h1 class="display">Srinivasa<br><span class="sai">Sai<u></u></span> Damarla</h1>
     <div class="line display">I build <b>fun</b> things and dig into data</div>
-    <div class="chips"><span class="chip"><i style="background:var(--accent)"></i>Always tinkering</span><span class="chip"><i style="background:var(--sage)"></i>Canberra, Australia</span><span class="chip"><i style="background:var(--mustard)"></i>Data science, ANU</span></div>
+    <div class="chips"><span class="chip">${ICONS.wrench}Always tinkering</span><span class="chip">${ICONS.pin}Canberra, Australia</span><span class="chip">${ICONS.cap}Data science, ANU</span></div>
   </div>
   <div class="note hand">Mr. Fluff,<br>my sidekick</div><div class="arrow">${arrow}</div>
   <div class="stage"><div class="blob"></div><img class="fluff" src="${fluff}"></div>

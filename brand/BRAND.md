@@ -33,9 +33,15 @@ glow, no glass.
 
 Sentence case everywhere. No all-caps labels.
 
+## Not this
+
+The stock "made by AI" look is out: coloured dots in pills (chips get a line icon instead), emoji in
+headings, walls of shields.io badges, stats cards and streak graphs, gradient text, purple-blue glows,
+glass panels, Inter, and rows of identical cards with an icon on top.
+
 ## Shape
 
-Radius 18px for cards, pills for chips. 2 to 2.5px ink outlines. Hard shadow `5px 5px 0` in ink (3px for
+Radius 18px for cards, pills for chips. A chip is a line icon (24px grid, 2px stroke, round joins, in the accent colour) plus a few words. 2 to 2.5px ink outlines. Hard shadow `5px 5px 0` in ink (3px for
 chips). Stickers: a small chart card, a burst, a plus, a hand-drawn arrow.
 
 ## Assets
