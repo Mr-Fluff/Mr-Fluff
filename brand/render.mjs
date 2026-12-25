@@ -102,12 +102,13 @@ const card = (theme, p) => `<!doctype html><html><head>${base(theme)}<style>
   <div class="foot"><div class="stack">${p.stack.map((s) => `<span>${s}</span>`).join("")}</div><span class="go">Repo →</span></div></div>
 </div></div></body></html>`;
 
-const avatar = () => `<!doctype html><html><head>${base("light")}<style>
-  .a{width:500px;height:500px;background:var(--accent);display:grid;place-items:center;position:relative;overflow:hidden}
+// The GitHub profile picture: Mr. Fluff in his circle, on white or on black.
+const avatar = (bg) => `<!doctype html><html><head>${base(bg === "black" ? "dark" : "light")}<style>
+  .a{width:500px;height:500px;background:${bg === "black" ? "#0d0f15" : "#ffffff"};display:grid;place-items:center;position:relative;overflow:hidden}
   .ring{position:absolute;width:410px;height:410px;border-radius:50%;background:var(--blob);border:4px solid var(--outline)}
-  .f{position:relative;width:360px;margin-top:34px}
+  .f{position:relative;width:380px;margin-top:22px}
   .s{position:absolute}
-</style></head><body><div class="a" id="shot"><div class="ring"></div><img class="f" src="${fluff}">
+</style></head><body><div class="a" id="shot"><img class="f" src="${fluff}">
 </div></body></html>`;
 
 // ---------- render ----------
@@ -127,5 +128,6 @@ for (const theme of ["light", "dark"]) {
   await shoot(`banner-${theme}`, banner(theme));
   for (const p of PROJECTS) await shoot(`work-${p.slug}-${theme}`, card(theme, p));
 }
-await shoot("avatar", avatar(), { transparent: false });
+await shoot("avatar-white", avatar("white"), { transparent: false });
+await shoot("avatar-black", avatar("black"), { transparent: false });
 await browser.close();

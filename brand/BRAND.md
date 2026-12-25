@@ -1,6 +1,6 @@
 # The Mr. Fluff look
 
-One look for everything I make: the portfolio, this GitHub profile, and my projects' pages and READMEs.
+The look of my portfolio and this GitHub profile. Only those two: my other projects keep their own themes.
 Values live in [tokens.json](tokens.json). The portfolio's `src/styles/tokens.css` is the original; keep them in step.
 
 ## Feel
@@ -47,7 +47,7 @@ chips). Stickers: a small chart card, a burst, a plus, a hand-drawn arrow.
 ## Assets
 
 `assets/` holds the rendered images: the banner, project cards (light and dark) and `avatar.png` for
-the GitHub profile picture. `fluff.png` is Mr. Fluff with a transparent background.
+the GitHub profile picture (`avatar-white.png` and `avatar-black.png`). `fluff.png` is Mr. Fluff with a transparent background.
 
 - `npm run fluff`: captures Mr. Fluff from the live portfolio again (after he changes there).
 - `npm run render`: redraws the banner, cards and avatar from `tokens.json` and the text in `render.mjs`.
